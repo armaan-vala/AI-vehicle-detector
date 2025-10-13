@@ -7,15 +7,15 @@
 
 An awesome Python application that uses the blazing-fast YOLOv8 model to detect cars, trucks, buses, and motorcycles in real-time from any video source!
 
----
-
 ## <a id="project-demo"></a>
 
 🎥 **Project Demo**
 
 This is where you show off your incredible work!  
 
-![Project Demo GIF](https://github.com/armaan-vala/AI-vehicle-detector/blob/main/videos/demo.gif)
+<p align="center">
+  <img src="videos/demo.gif">
+</p>
 
 ---
 
