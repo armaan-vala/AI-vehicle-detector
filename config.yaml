@@ -1,0 +1,12 @@
+# To use the webcam, uncomment the line below and comment out the video file line
+input_source: 0
+
+# To use a video file, use the line below
+# input_source: 'videos/traffic.mp4'
+
+# -Model Configuration -
+model_name: 'yolov8n.pt'  
+confidence_threshold: 0.4 # Only detect objects with confidence > 40%
+
+# -Output Configuration -
+output_path: 'output/result.avi'
